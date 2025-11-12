@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Methods Example</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo-1"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo1"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo3"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo4"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo5"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo6"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo7"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo8"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo9"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo10"></p>
+    <p class="text-2xl text-green-500 text-center bg-black" id="demo11"></p>
+
+
+
+    <script>
+        // 1️⃣ Push
+
+        const sir = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+
+        document.getElementById("demo-1").innerHTML = sir.push("Sir Ahad", "Who will come next?");
+
+        // 2️ Pop
+
+        const sir1 = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        sir1.pop();
+        console.log("Pop:", sir1);
+
+        // 3️ Shift
+
+        const shift = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        shift.shift();
+        console.log("Shift:", shift);
+
+        // 4️ Unshift
+
+        let unshift = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        unshift.unshift("Who will come next?");
+        console.log("Unshift:", unshift);
+
+        // 5️ Length
+
+        let lengthArr = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        console.log("Length:", lengthArr.length);
+
+        // 6️ To String
+
+        const toString1 = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        let mylist = toString1.toString();
+        console.log("To String:", mylist);
+
+        // 7️ At
+
+        let at111 = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        console.log("At:", at111.at(2));
+
+        // 8️ Join 
+
+        const join1 = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        document.getElementById("demo").innerHTML = join1.join(" *");
+
+        //  9 delete   
+
+        const delete1 = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+
+        document.getElementById("demo1").innerHTML =
+            "Who will come next?: " + delete1[0];
+
+
+        // 10 concat
+
+        const sirahad = ["Sir Ahad"];
+        const girls = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        const sirlife = girls.concat(sirahad);
+
+        document.getElementById("demo3").innerHTML = sirlife;
+
+        //  11 flat
+
+        const flat1 = [["DEAD ZONE"], ["CALL OF DUTY"], ["PUBG"], ["FREE FIRE"], ["Sir Ahad"]];
+
+        const newArr = flat1.flat();
+        document.getElementById("demo4").innerHTML = newArr;
+
+        // 12 slice
+
+        const slice1 = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        const slice2 = slice1.slice(1, 3);
+        document.getElementById("demo5").innerHTML = slice1 + "<br><br>" + slice2;
+
+        // 13 splice
+
+        let splice2 = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        splice2.splice(1, 0, "Who will come next?", "Game");
+        document.getElementById("demo6").innerHTML = splice2;
+
+        // 14 sapliced
+
+        const months = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        const spliced = months.toSpliced(0, 1);
+
+        document.getElementById("demo7").innerHTML = spliced;
+
+        // 15 copywithin
+
+        const copywithin = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        document.getElementById("demo8").innerHTML = copywithin.copyWithin(2, 0);
+
+
+        // 16 indexOf
+        const indaxof = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "FREE FIRE"];
+        let position1 = indaxof.indexOf("FREE FIRE") + 1;
+        document.getElementById("demo9").innerHTML = "FREE FIRE is found in position " + position1;
+
+        // 17 lastIndexOf
+        const ali = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "DEAD ZONE", "FREE FIRE"];
+        let position2 = ali.lastIndexOf("FREE FIRE") + 1;
+        console.log("FREE FIRE last found at position:", position2);
+
+        // 18 includes
+        let check = ["DEAD ZONE", "CALL OF DUTY", "PUBG", "DEAD ZONE", "FREE FIRE"];
+        document.getElementById("demo11").innerHTML =
+            check.includes("FREE FIRE") ? "FREE FIRE is found" : "Mango is not found";
+
+
+        // 19 spread
+        const fruits = ["apple", "banana", "mango"];
+        const moreFruits = [...fruits, "orange", "grape"];
+        console.log(moreFruits);
+
+
+
+
+        // Object
+
+        let person = {
+            name: "Ibtsam Bin Tariq",
+            age: 25,
+            address: {
+                street: "123 Main Street",
+                city: "Karachi",
+                country: "Pakistan"
+            },
+            person2:{
+                name2: "ahad",
+                age2: 22,
+            },
+            father: "Tariq"
+        };
+
+        console.log(person.person2.age2);
+        
+       
+
+
+
+
+    </script>
+</body>
+
+</html>
